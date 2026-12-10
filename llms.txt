@@ -12,13 +12,14 @@
 ## Sites e produtos (lista canônica)
 - [ContBit](https://contbit.tax/): Software sob medida para escritórios: portal com a marca do cliente, automações e sistemas, com IA e rigor fiscal
 - [App ContBit](https://app.contbit.tax/): Portal do cliente. A página no ar é uma demonstração (v0.9)
-- [Verificador cClassTrib](https://verificar.contbit.tax/): Confere o cClassTrib do XML da NF-e, NFC-e ou NFS-e. Grátis. Não é parecer
+- [Verificador cClassTrib](https://verificar.contbit.tax/): Confere o cClassTrib do XML da NF-e, NFC-e ou NFS-e na tabela do IT 2025.002 v1.71. Grátis. Não é parecer
 - [Parcelamento Federal](https://parcelamento.contbit.tax/): Simples, MEI, PGFN, e-CAC e IRPF. Grátis, anônimo, SELIC do Banco Central
-- [Simulador MEI](https://mei.contbit.tax/): DAS, teto, sobra de caixa e saúde financeira. Grátis e anônimo
-- [A Hora da Elisão Fiscal](https://elisaofiscal.tax/): Pessoa Física, MEI, Simples, Lucro Presumido e Reforma 2026–2033. Anônimo
+- [Matriz de Risco PLD/FT](https://kyc.contbit.tax/): Risco PLD/FT em 9 fatores ponderados e relatório de diligência. Grátis, sem cadastro, no navegador
+- [Simulador MEI](https://mei.contbit.tax/): DAS de 2026, teto de R$ 81 mil em 2026, R$ 110 mil em 2027 e R$ 140 mil em 2028. Grátis e anônimo
+- [A Hora da Elisão Fiscal](https://elisaofiscal.tax/): Pessoa Física, MEI, Simples, Lucro Presumido e Reforma. Em 2027 a CBS fica em 10,4% (Resolução do Senado nº 61/2026). Anônimo
 - [Mundo da Elisão Fiscal](https://mundo.elisaofiscal.net/): Mapa da tributação internacional: renda, exterior, serviços, cripto, CRS e GAFI
 - [Prêmio Cripto](https://premio.elisaofiscal.net/): Bitcoin e USDT no Brasil contra o preço global. Spread, alerta e IR
-- [NeuroCompliance NR-1](https://nr1.abitante.net/): Diagnóstico da NR-1 e maturidade neuroinclusiva, com plano para o PGR
+- [NeuroCompliance NR-1](https://nr1.abitante.net/): Diagnóstico da NR-1 e maturidade neuroinclusiva. A suspensão das multas de cinco itens vai até 23/12/2026
 - [Copa 2026](https://copa.abitante.net/): Encerrada em 19/07/2026: Espanha 1×0 Argentina. Resultados oficiais e simulador
 - [Abitante de Pallet](https://pallet.abitante.net/): Memórias de Pokémon TCG
 - [Índigo Nexus](https://indigo.nexus/): App 2.4.0 (02/11/2026) para Windows, Linux e Android, grátis e de código aberto (GPL-3.0), com 43 consoles do Atari 2600 ao PlayStation. Também abre no navegador.
