@@ -4,6 +4,15 @@ Todas as mudanças relevantes deste projeto são registradas aqui.
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 Histórico anterior a este arquivo: ver commits do repositório e o README.
 
+## [2026-12-10]
+### Alterado
+- Diretório (`sites.html` e `llms.txt`) inclui a Matriz de Risco PLD/FT
+  (kyc.contbit.tax), que a home já listava. `numberOfItems` passa a 14.
+- Textos do portfólio acompanham o que os produtos publicam agora: CBS de 2027
+  em 10,4% (Resolução do Senado nº 61/2026) na Elisão; tabela cClassTrib no
+  IT 2025.002 v1.71; tetos do MEI de 2027 (R$ 110 mil) e 2028 (R$ 140 mil);
+  suspensão das multas da NR-1 até 23/12/2026.
+
 ## [2026-11-04]
 ### Alterado
 - Foto nova, com a camisa da Urban, nas seções da contratação e Sobre (JPEG 400×400 embutido,
