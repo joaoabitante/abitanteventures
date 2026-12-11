@@ -9,7 +9,7 @@ Posicionamento: vender o perfil para fintechs, escritórios e grandes empresas (
 
 **No ar:** https://joao.abitante.net/
 **Diretório de sites:** https://joao.abitante.net/sites.html
-**Segurança:** [SECURITY.md](SECURITY.md) · **Histórico:** [CHANGELOG.md](CHANGELOG.md) · **Contexto para IAs:** [AGENTS.md](AGENTS.md)
+**Segurança:** [SECURITY.md](SECURITY.md) · **Histórico:** [CHANGELOG.md](CHANGELOG.md) · **Contexto para IAs:** [AGENTS.md](AGENTS.md) e [CONTEXTO.md](CONTEXTO.md)
 
 Página única, sem frameworks e sem dependências externas (HTML + CSS + JavaScript puro). A foto está embutida no próprio arquivo, então **`index.html` é tudo que o site precisa para funcionar**, inclusive offline.
 
