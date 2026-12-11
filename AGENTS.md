@@ -13,7 +13,7 @@
 - A pasta irmã `Site João Abitante Ventures` é uma versão antiga single-file. A versão publicada é ESTA.
 
 ## Como trabalhar
-- Leia o `README.md` e o `CHANGELOG.md` deste projeto (se existirem) antes de qualquer mudança.
+- Leia o `CONTEXTO.md`, o `README.md` e o `CHANGELOG.md` antes de qualquer mudança. O `CONTEXTO.md` guarda o estado vigente do ecossistema (CBS de 2027, cClassTrib v1.71, tetos do MEI, prazo da NR-1 e o diretório de 14 sites) para outra IA não regredir o que já foi publicado.
 - O **GitHub é a única fonte da verdade**; a Vercel é espelho (deploy automático no push).
 - Nunca faça deploy manual (`vercel --prod`) nem publique com árvore suja; nunca edite no painel da Vercel.
 - Trabalhe em branch (`fix/descricao-curta`); commits atômicos (`fix:`, `chore:`, `seo:`).
