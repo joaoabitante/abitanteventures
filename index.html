@@ -468,17 +468,18 @@ section{padding:110px 0;position:relative}
 #projetos .proj-more a:hover{color:var(--txt)}
 #projetos .proj-more a:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
 
-#githubs .gh-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+#githubs .gh-list{list-style:none;margin:0;padding:0;counter-reset:gh;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
 #githubs .gh-list li{background:var(--panel);border:1px solid var(--stroke);border-radius:var(--r);padding:22px}
 #githubs .gh-list .cat{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--cyan);margin:0 0 10px}
+#githubs .gh-list .cat::before{counter-increment:gh;content:counter(gh,decimal-leading-zero) "  "}
 #githubs .gh-list h3{font-size:1.35rem;margin:0 0 10px}
 #githubs .gh-list h3 a{color:inherit;border-bottom:1px solid transparent}
 #githubs .gh-list h3 a:hover{color:var(--sky)}
 #githubs .gh-list p{color:var(--txt-dim);margin:0 0 12px}
 #githubs .gh-list p:last-child{margin-bottom:0}
+#githubs .gh-list .para{color:var(--txt);font-size:.92rem}
 #githubs .gh-list a{color:var(--sky)}
 #githubs .gh-list a:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
-#githubs .gh-note{margin:18px 0 0;max-width:720px;color:var(--txt-dim)}
 #projetos .case-spotlight{margin-top:48px;margin-bottom:0}
 .sr-only{
   position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
@@ -1610,32 +1611,33 @@ footer{border-top:1px solid var(--stroke);padding:64px 0 32px;background:rgba(5,
 <section id="githubs" aria-labelledby="githubs-title">
   <div class="container">
     <div class="section-head reveal">
-      <span class="tag">Referência · conferido em 14/12/2026</span>
-      <h2 id="githubs-title">GitHub de quem saiu de auditoria e consultoria</h2>
-      <p>Para contador e para quem faz FP&amp;A. Entrou código público que se abre e se usa: perfil que diz ter passado por Big Four, e o GitHub oficial da McKinsey. Não é ranking e não é indicação de contratação.</p>
+      <span class="tag">Antologia · 14/12/2026</span>
+      <h2 id="githubs-title">Três GitHubs para contador e FP&amp;A</h2>
+      <p>Cada ficha tem o repositório, o que o código faz e onde ele para. A biografia é a frase do perfil. A firma só entra quando o repositório é da firma.</p>
     </div>
-    <ul class="gh-list">
+    <ol class="gh-list">
       <li>
-        <p class="cat">Auditoria · amostragem</p>
+        <p class="cat">Amostragem do razão</p>
         <h3><a href="https://github.com/PyBalance" target="_blank" rel="noopener noreferrer">Dadong <span class="sr-only">(GitHub, site externo)</span></a></h3>
-        <p>O perfil diz: contador, 15 anos de contabilidade, 8 em Big Four. Não nomeia a firma.</p>
-        <p><a href="https://github.com/PyBalance/Audit_Sampling" target="_blank" rel="noopener noreferrer">Audit_Sampling</a> faz amostragem de unidade monetária em Rust. O comando lê o razão em Excel ou CSV, separa por relatório de conta e devolve a amostra. A avaliação do erro ainda não está no repositório.</p>
+        <p>No perfil: “Accountant + Coding. 15 years of Accounting experience (8 years Big Four).” A firma não está escrita.</p>
+        <p><a href="https://github.com/PyBalance/Audit_Sampling" target="_blank" rel="noopener noreferrer">Audit_Sampling</a>, em Rust, faz amostragem de unidade monetária. Lê o razão em Excel ou CSV, separa pela conta do relatório e devolve a amostra.</p>
+        <p class="para">Para na extração. A avaliação do erro não está no repositório.</p>
       </li>
       <li>
-        <p class="cat">Auditoria · acesso a sistema</p>
+        <p class="cat">Quem acessa o sistema</p>
         <h3><a href="https://github.com/albertoanalytics" target="_blank" rel="noopener noreferrer">Alberto <span class="sr-only">(GitHub, site externo)</span></a></h3>
-        <p>O perfil diz alumni de Big Four e do BID. Não nomeia a firma de auditoria.</p>
-        <p>Três scripts de inspeção de acesso, para controle geral de TI: <a href="https://github.com/albertoanalytics/SAP-User-Access-Control-Inspector" target="_blank" rel="noopener noreferrer">SAP</a> (ABAP), <a href="https://github.com/albertoanalytics/Dynamics365-AccessControl-Inspector" target="_blank" rel="noopener noreferrer">Dynamics 365</a> (PowerShell) e <a href="https://github.com/albertoanalytics/netsuite-access-control-script" target="_blank" rel="noopener noreferrer">NetSuite</a> (SuiteScript).</p>
+        <p>No perfil: “Big Four &amp; IDB Alumnus.” A firma de auditoria não está escrita. IDB é o BID.</p>
+        <p>Três listagens de usuário e papel: <a href="https://github.com/albertoanalytics/SAP-User-Access-Control-Inspector" target="_blank" rel="noopener noreferrer">SAP</a> em ABAP, <a href="https://github.com/albertoanalytics/Dynamics365-AccessControl-Inspector" target="_blank" rel="noopener noreferrer">Dynamics 365</a> em PowerShell, <a href="https://github.com/albertoanalytics/netsuite-access-control-script" target="_blank" rel="noopener noreferrer">NetSuite</a> em SuiteScript.</p>
+        <p class="para">Para na lista. O script não diz se o acesso está certo.</p>
       </li>
       <li>
-        <p class="cat">Consultoria · painel e pipeline</p>
+        <p class="cat">Painel a partir da planilha</p>
         <h3><a href="https://github.com/mckinsey" target="_blank" rel="noopener noreferrer">McKinsey <span class="sr-only">(GitHub, site externo)</span></a></h3>
-        <p>É o GitHub da firma, conta verificada. Não é o perfil de alguém que saiu. Os perfis de ex-McKinsey que abri hoje são curso, bootcamp ou repositório sem ferramenta de orçamento.</p>
-        <p><a href="https://github.com/mckinsey/vizro" target="_blank" rel="noopener noreferrer">Vizro</a> monta painel em Python: gráfico, tabela, cartão de indicador e filtro. A planilha entra quando o dado está num catálogo do Kedro (CSV, Excel ou Parquet).</p>
-        <p><a href="https://github.com/kedro-org/kedro" target="_blank" rel="noopener noreferrer">Kedro</a> organiza o pipeline desses dados de forma reproduzível. Nasceu em 2017 na QuantumBlack, empresa de IA da McKinsey. Em janeiro de 2022 a McKinsey doou o projeto à Linux Foundation. O repositório de hoje é o da fundação.</p>
+        <p>GitHub da firma, não de um ex-funcionário.</p>
+        <p><a href="https://github.com/mckinsey/vizro" target="_blank" rel="noopener noreferrer">Vizro</a> monta o painel em Python: gráfico, tabela, indicador e filtro. O arquivo entra pelo catálogo do <a href="https://github.com/kedro-org/kedro" target="_blank" rel="noopener noreferrer">Kedro</a> (CSV, Excel ou Parquet).</p>
+        <p class="para">O Kedro começou em 2017 na QuantumBlack, empresa de IA da McKinsey. Em janeiro de 2022 a McKinsey doou o código à Linux Foundation. Não calcula orçamento nem forecast.</p>
       </li>
-    </ul>
-    <p class="gh-note">Ainda não entrou um modelo de orçamento ou forecast escrito por alguém que saiu de consultoria e que outra pessoa consiga rodar. O que a McKinsey publica é painel e pipeline de dados. Perfil vazio, fork de curso e texto que só aparece no LinkedIn ficaram de fora.</p>
+    </ol>
   </div>
 </section>
 

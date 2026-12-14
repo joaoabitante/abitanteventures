@@ -16,6 +16,10 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
   doado à Linux Foundation em janeiro de 2022). A nota deixa claro que isso
   não é um modelo de orçamento e que perfis de ex-McKinsey sem ferramenta
   ficaram de fora.
+### Alterado
+- A seção virou antologia de três fichas (amostragem, acesso, painel). Cada
+  ficha diz o que o código faz e onde para. Saíram o diário da pesquisa e a
+  lista do que ficou de fora.
 
 ## [2026-12-10]
 ### Alterado
