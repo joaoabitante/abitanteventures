@@ -4,6 +4,14 @@ Todas as mudanças relevantes deste projeto são registradas aqui.
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 Histórico anterior a este arquivo: ver commits do repositório e o README.
 
+## [2026-12-14]
+### Adicionado
+- Seção no hub com GitHubs públicos de quem diz, no próprio perfil, ter passado
+  por Big Four e publicou código de auditoria: amostragem MUS (Dadong /
+  PyBalance) e inspeção de acesso em SAP, Dynamics 365 e NetSuite (Alberto /
+  albertoanalytics). A seção diz que não é ranking e que FP&A ficou de fora
+  porque não houve perfil no mesmo critério.
+
 ## [2026-12-10]
 ### Alterado
 - Diretório (`sites.html` e `llms.txt`) inclui a Matriz de Risco PLD/FT
