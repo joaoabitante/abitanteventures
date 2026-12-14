@@ -11,6 +11,15 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
   PyBalance) e inspeção de acesso em SAP, Dynamics 365 e NetSuite (Alberto /
   albertoanalytics). A seção diz que não é ranking e que FP&A ficou de fora
   porque não houve perfil no mesmo critério.
+- GitHub oficial da McKinsey na mesma seção: Vizro (painel com gráfico, tabela,
+  indicador e filtro) e Kedro (pipeline de dados, nascido na QuantumBlack e
+  doado à Linux Foundation em janeiro de 2022). A nota deixa claro que isso
+  não é um modelo de orçamento e que perfis de ex-McKinsey sem ferramenta
+  ficaram de fora.
+### Alterado
+- A seção virou antologia de três fichas (amostragem, acesso, painel). Cada
+  ficha diz o que o código faz e onde para. Saíram o diário da pesquisa e a
+  lista do que ficou de fora.
 
 ## [2026-12-10]
 ### Alterado
