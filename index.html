@@ -1997,17 +1997,17 @@ footer{border-top:1px solid var(--stroke);padding:64px 0 32px;background:rgba(5,
       var emailEl = document.getElementById('email');
       var msgEl = document.getElementById('mensagem');
       if(!nomeEl || !emailEl || !msgEl) return;
-      var nome = encodeURIComponent(nomeEl.value.trim());
-      var empresa = encodeURIComponent(empEl ? empEl.value.trim() : '');
-      var email = encodeURIComponent(emailEl.value.trim());
-      var msg = encodeURIComponent(msgEl.value.trim());
+      var nome = nomeEl.value.trim();
+      var empresa = empEl ? empEl.value.trim() : '';
+      var email = emailEl.value.trim();
+      var msg = msgEl.value.trim();
       if(!nome || !email || !msg){ if(form.reportValidity) form.reportValidity(); return; }
-      var subject = 'Contato via site — ' + decodeURIComponent(nome);
-      var body = 'Nome: '+decodeURIComponent(nome)+
-        '%0D%0AEmpresa: '+(empresa || '-')+
-        '%0D%0AE-mail: '+decodeURIComponent(email)+
-        '%0D%0A%0D%0AMensagem:%0D%0A'+decodeURIComponent(msg);
-      window.location.href = 'mailto:contbit@gmail.com?subject='+encodeURIComponent(subject)+'&body='+body;
+      var subject = 'Contato via site — ' + nome;
+      var body = 'Nome: '+nome+
+        '\r\nEmpresa: '+(empresa || '-')+
+        '\r\nE-mail: '+email+
+        '\r\n\r\nMensagem:\r\n'+msg.replace(/\r?\n/g, '\r\n');
+      window.location.href = 'mailto:contbit@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
     });
   }
 
