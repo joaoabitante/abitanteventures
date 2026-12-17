@@ -7,6 +7,7 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
 ## [Não publicado]
 
 ### Corrigido
+- Exibir no cartão do Instagram apenas o perfil de destino, @teaempreende.
 - Preservar caracteres especiais no e-mail de contato.
 
 ## [2026-12-14]
