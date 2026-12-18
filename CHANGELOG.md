@@ -6,6 +6,8 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
 
 ## [Não publicado]
 
+- Separa indicação, contratação e contato por WhatsApp.
+
 ### Corrigido
 - Preservar caracteres especiais no e-mail de contato.
 
