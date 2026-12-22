@@ -15,6 +15,7 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
   prorrogação de 90 dias a partir de 23/12/2026 decidida pelo STF (ADPF 1316).
 
 ### Corrigido
+- Exibir no cartão do Instagram apenas o perfil de destino, @teaempreende.
 - Preservar caracteres especiais no e-mail de contato.
 
 ## [2026-12-14]
