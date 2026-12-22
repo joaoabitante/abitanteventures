@@ -19,10 +19,10 @@
 - [A Hora da Elisão Fiscal](https://elisaofiscal.tax/): Pessoa Física, MEI, Simples, Lucro Presumido e Reforma. Em 2027 a CBS fica em 10,4% (Resolução do Senado nº 61/2026). Anônimo
 - [Mundo da Elisão Fiscal](https://mundo.elisaofiscal.net/): Mapa da tributação internacional: renda, exterior, serviços, cripto, CRS e GAFI
 - [Prêmio Cripto](https://premio.elisaofiscal.net/): Bitcoin e USDT no Brasil contra o preço global. Spread, alerta e IR
-- [NeuroCompliance NR-1](https://nr1.abitante.net/): Diagnóstico da NR-1 e maturidade neuroinclusiva. A suspensão das multas de cinco itens vai até 23/12/2026
+- [NeuroCompliance NR-1](https://nr1.abitante.net/): Diagnóstico da NR-1 e maturidade neuroinclusiva. A suspensão das multas de cinco itens vai até março de 2027
 - [Copa 2026](https://copa.abitante.net/): Encerrada em 19/07/2026: Espanha 1×0 Argentina. Resultados oficiais e simulador
 - [Abitante de Pallet](https://pallet.abitante.net/): Memórias de Pokémon TCG
-- [Índigo Nexus](https://indigo.nexus/): App 2.4.0 (02/11/2026) para Windows, Linux e Android, grátis e de código aberto (GPL-3.0), com 43 consoles do Atari 2600 ao PlayStation. Também abre no navegador.
+- [Índigo Nexus](https://indigo.nexus/): App 2.9.0 (11/12/2026) para Windows, Linux e Android, grátis e de código aberto (GPL-3.0), com 46 consoles do Atari 2600 ao Dreamcast. Também abre no navegador.
 - [João Abitante Ventures](https://joao.abitante.net/): Hub profissional — Contador CRC-SP, TaxTech e IA
 
 ## Hubs para indexação
