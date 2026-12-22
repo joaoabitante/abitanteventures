@@ -8,6 +8,12 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
 
 - Separa indicação, contratação e contato por WhatsApp.
 
+### Alterado
+- Índigo Nexus: o hub, o diretório e o `llms.txt` passam da versão 2.4.0 com 43
+  consoles para a 2.9.0, de 11/12/2026, com 46 consoles.
+- NeuroCompliance: a suspensão das multas da NR-1 vai até março de 2027, com a
+  prorrogação de 90 dias a partir de 23/12/2026 decidida pelo STF (ADPF 1316).
+
 ### Corrigido
 - Preservar caracteres especiais no e-mail de contato.
 
