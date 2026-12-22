@@ -29,6 +29,11 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
   lista do que ficou de fora.
 
 ## [2026-12-10]
+### Adicionado
+- `CONTEXTO.md`: panorama do ecossistema para outra IA não regredir CBS de 2027,
+  cClassTrib v1.71, tetos do MEI, prazo da NR-1 e o diretório de 14 sites.
+  `AGENTS.md` e `README.md` apontam para ele.
+
 ### Alterado
 - Diretório (`sites.html` e `llms.txt`) inclui a Matriz de Risco PLD/FT
   (kyc.contbit.tax), que a home já listava. `numberOfItems` passa a 14.
