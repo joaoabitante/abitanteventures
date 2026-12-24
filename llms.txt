@@ -11,7 +11,6 @@
 
 ## Sites e produtos (lista canônica)
 - [ContBit](https://contbit.tax/): Software sob medida para escritórios: portal com a marca do cliente, automações e sistemas, com IA e rigor fiscal
-- [App ContBit](https://app.contbit.tax/): Portal do cliente. A página no ar é uma demonstração (v0.9)
 - [Verificador cClassTrib](https://verificar.contbit.tax/): Confere o cClassTrib do XML da NF-e, NFC-e ou NFS-e na tabela do IT 2025.002 v1.71. Grátis. Não é parecer
 - [Parcelamento Federal](https://parcelamento.contbit.tax/): Simples, MEI, PGFN, e-CAC e IRPF. Grátis, anônimo, SELIC do Banco Central
 - [Matriz de Risco PLD/FT](https://kyc.contbit.tax/): Risco PLD/FT em 9 fatores ponderados e relatório de diligência. Grátis, sem cadastro, no navegador
