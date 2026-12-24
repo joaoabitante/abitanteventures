@@ -14,6 +14,10 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
 - NeuroCompliance: a suspensão das multas da NR-1 vai até março de 2027, com a
   prorrogação de 90 dias a partir de 23/12/2026 decidida pelo STF (ADPF 1316).
 
+### Removido
+- App ContBit (`app.contbit.tax`), que saiu do ar: card, rodapé, diretório,
+  `llms.txt` e JSON-LD. `numberOfItems` passa a 13 e o bloco Trabalho, a 10.
+
 ### Corrigido
 - Preservar caracteres especiais no e-mail de contato.
 
