@@ -1,0 +1,29 @@
+@prefix ab: <https://joao.abitante.net/ontology#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://joao.abitante.net/ontology> a owl:Ontology ;
+  rdfs:label "Ontologia do ecossistema João Abitante"@pt-BR ;
+  owl:versionInfo "1.0.0" ;
+  dcterms:description "Camada de extensão mínima para iniciativas, status de ciclo de vida e marcos estratégicos, reutilizando vocabulários existentes."@pt-BR .
+
+ab:Initiative a owl:Class ; rdfs:subClassOf schema:Thing ; rdfs:label "Iniciativa"@pt-BR .
+ab:Roadmap a owl:Class ; rdfs:subClassOf schema:CreativeWork ; rdfs:label "Roadmap"@pt-BR .
+ab:Milestone a owl:Class ; rdfs:subClassOf schema:Thing ; rdfs:label "Marco planejado"@pt-BR .
+ab:domain a owl:ObjectProperty ; rdfs:range skos:Concept ; rdfs:label "Domínio de atuação"@pt-BR .
+ab:lifecycleStatus a owl:ObjectProperty ; rdfs:range skos:Concept ; rdfs:label "Situação do ciclo de vida"@pt-BR .
+ab:buildsOn a owl:ObjectProperty ; rdfs:label "Construído a partir de"@pt-BR .
+ab:plannedIn a owl:ObjectProperty ; rdfs:range ab:Milestone ; rdfs:label "Marco de planejamento"@pt-BR .
+ab:hasMilestone a owl:ObjectProperty ; rdfs:domain ab:Roadmap ; rdfs:range ab:Milestone ; rdfs:label "Possui marco"@pt-BR .
+ab:targetYear a owl:DatatypeProperty ; rdfs:domain ab:Milestone ; rdfs:range xsd:gYear ; rdfs:label "Ano-alvo"@pt-BR .
+ab:objective a owl:DatatypeProperty ; rdfs:domain ab:Milestone ; rdfs:range xsd:string ; rdfs:label "Objetivo"@pt-BR .
+ab:personalInterest a owl:ObjectProperty ;
+  rdfs:domain schema:Person ;
+  rdfs:range skos:Concept ;
+  rdfs:label "Interesse pessoal"@pt-BR ;
+  rdfs:comment "Interesse declarado, distinguido das competências profissionais; não implica parceria, patrocínio ou endosso."@pt-BR .
