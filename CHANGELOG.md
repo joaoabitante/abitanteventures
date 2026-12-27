@@ -24,6 +24,8 @@ Histórico anterior a este arquivo: ver commits do repositório e o README.
 
 ## [Não publicado]
 
+- Antecipa as tags Open Graph da página inicial e define cartão JPEG de 1200 × 630 nas quatro páginas públicas.
+
 - Separa indicação, contratação e contato por WhatsApp.
 
 ### Alterado
