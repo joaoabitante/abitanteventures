@@ -725,7 +725,7 @@
       "brand": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#contbit-marca"
       },
-      "image": "https://joao.abitante.net/projetos/contbit.webp"
+      "image": "https://joao.abitante.net/icones/contbit.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-a-hora-da-elisao-fiscal",
@@ -745,7 +745,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/a-hora-da-elisao-fiscal.webp"
+      "image": "https://joao.abitante.net/icones/a-hora-da-elisao-fiscal.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-indigo-nexus",
@@ -765,7 +765,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/indigo-nexus.webp",
+      "image": "https://joao.abitante.net/icones/indigo-nexus.png",
       "operatingSystem": [
         "Windows",
         "Linux",
@@ -795,7 +795,7 @@
       "brand": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#autista-empreende-marca"
       },
-      "image": "https://joao.abitante.net/projetos/autista-empreende.webp"
+      "image": "https://joao.abitante.net/icones/autista-empreende.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-matriz-de-risco-pld-ft",
@@ -815,7 +815,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/matriz-de-risco-pld-ft.webp"
+      "image": "https://joao.abitante.net/icones/matriz-de-risco-pld-ft.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-neurocompliance-nr-1",
@@ -835,7 +835,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/neurocompliance-nr-1.webp"
+      "image": "https://joao.abitante.net/icones/neurocompliance-nr-1.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-simulador-mei",
@@ -855,7 +855,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/simulador-mei.webp"
+      "image": "https://joao.abitante.net/icones/simulador-mei.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-verificador-cclasstrib",
@@ -875,7 +875,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/verificador-cclasstrib.webp"
+      "image": "https://joao.abitante.net/icones/verificador-cclasstrib.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-parcelamento-federal",
@@ -895,7 +895,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/parcelamento-federal.webp"
+      "image": "https://joao.abitante.net/icones/parcelamento-federal.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-mundo-da-elisao-fiscal",
@@ -915,7 +915,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/mundo-da-elisao-fiscal.webp"
+      "image": "https://joao.abitante.net/icones/mundo-da-elisao-fiscal.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-premio-cripto",
@@ -935,7 +935,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/premio-cripto.webp"
+      "image": "https://joao.abitante.net/icones/premio-cripto.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-abitante-de-pallet",
@@ -955,7 +955,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/abitante-de-pallet.webp"
+      "image": "https://joao.abitante.net/icones/abitante-de-pallet.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-copa-2026",
@@ -975,7 +975,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/projetos/copa-2026.webp"
+      "image": "https://joao.abitante.net/icones/copa-2026.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-indigo-games",
@@ -1000,7 +1000,7 @@
       "ab:plannedIn": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#milestone-2027"
       },
-      "image": "https://joao.abitante.net/projetos/indigo-games.webp"
+      "image": "https://joao.abitante.net/icones/indigo-games.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-ai-strategic-planner",
@@ -1022,7 +1022,7 @@
       "ab:plannedIn": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#milestone-2027"
       },
-      "image": "https://joao.abitante.net/projetos/ai-strategic-planner.webp"
+      "image": "https://joao.abitante.net/icones/ai-strategic-planner.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#roadmap",

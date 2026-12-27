@@ -198,18 +198,18 @@ main[tabindex="-1"]:focus{outline:none}
 .project .text-link{overflow-wrap:anywhere;white-space:normal;max-width:100%;text-align:left}
 @media(max-width:670px){.catalog article{grid-template-columns:1fr;gap:7px}.catalog nav{gap:2px 16px}}
 
-/* Galeria de projetos */
-.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 24px}
-.projects .project{min-width:0;display:flex;flex-direction:column;border:0;background:transparent;padding:0;margin:0;align-items:flex-start}
-.projects .project[hidden]{display:none}
-.project-art{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#171436}
-.projects .project-head{margin:16px 0 0;line-height:1.3}
-.project-head .status{font-size:.875rem;color:#514384}
-.project[data-category="futuro"] .status{color:#844212}
-.projects .project h3{font-size:1.375rem;line-height:1.2;margin:6px 0 10px}
-.projects .project p{margin:0 0 12px}
-.projects .project .text-link{margin-top:auto;min-height:44px;display:inline-flex;align-items:center}
-.catalog article{grid-template-columns:208px minmax(0,1fr);align-items:center}
+
+/* Ícones de projeto em grade de 20 pixels */
+.project-art{display:block;width:44px;height:44px;box-sizing:border-box;padding:2px;border-radius:8px;background:#e5e2fa;image-rendering:pixelated}
+.project>.project-art{position:absolute;left:0;top:26px}
+.project[data-category="games"]>.project-art{background:#e6deff}
+.project[data-category="impacto"]>.project-art{background:#dbf5ef}
+.project[data-category="compliance"]>.project-art{background:#deecff}
+.project[data-category="futuro"]>.project-art{background:#ffebd5}
+.projects .project{min-width:0;align-items:flex-start}
+.projects .project-head{line-height:1.35}
+.projects .status{font-size:.875rem}
+.projects .project .text-link{display:inline-flex;align-items:center;min-height:44px}
+.catalog article{grid-template-columns:44px minmax(0,1fr);align-items:start;gap:18px}
 .catalog article h3{margin-bottom:6px}
-@media(max-width:1024px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.projects,.catalog article{grid-template-columns:1fr}.projects{gap:28px}.catalog article{gap:14px}.project-art{border-radius:10px}}
+@media(max-width:670px){.catalog article{gap:14px}}
