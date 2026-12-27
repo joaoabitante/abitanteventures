@@ -1,7 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://joao.abitante.net/</loc></url>
-  <url><loc>https://joao.abitante.net/sites.html</loc></url>
+  <url><loc>https://joao.abitante.net/sites.html</loc>
+    <image:image><image:loc>https://joao.abitante.net/projetos/contbit.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/a-hora-da-elisao-fiscal.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/indigo-nexus.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/autista-empreende.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/matriz-de-risco-pld-ft.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/neurocompliance-nr-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/simulador-mei.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/verificador-cclasstrib.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/parcelamento-federal.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/mundo-da-elisao-fiscal.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/premio-cripto.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/abitante-de-pallet.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/copa-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/indigo-games.webp</image:loc></image:image>
+    <image:image><image:loc>https://joao.abitante.net/projetos/ai-strategic-planner.webp</image:loc></image:image>
+  </url>
   <url><loc>https://joao.abitante.net/marca.html</loc></url>
   <url><loc>https://joao.abitante.net/ontologia.html</loc></url>
 </urlset>
