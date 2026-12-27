@@ -4,6 +4,10 @@ Todas as mudanças relevantes deste projeto são registradas aqui.
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 Histórico anterior a este arquivo: ver commits do repositório e o README.
 
+## [8.2] — 2026-12-27
+
+- Substitui os banners por 15 ícones originais de pixel art nos quadrados ao lado dos títulos e atualiza o sitemap e o catálogo.
+
 ## [8.1] — 2026-12-27
 
 - Adiciona 15 ilustrações originais ao portfólio e ao diretório, com tamanhos responsivos, texto alternativo, dados estruturados e sitemap de imagens.
