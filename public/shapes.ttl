@@ -1,0 +1,21 @@
+@prefix ab: <https://joao.abitante.net/ontology#> .
+@prefix schema: <https://schema.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix k: <https://joao.abitante.net/knowledge.jsonld#> .
+
+ab:PortfolioShape a sh:NodeShape ;
+  sh:targetSubjectsOf ab:lifecycleStatus ;
+  sh:property [ sh:path schema:name ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path ab:lifecycleStatus ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( k:status-existente k:status-planejado ) ] .
+ab:DomainShape a sh:NodeShape ;
+  sh:targetSubjectsOf ab:domain ;
+  sh:property [ sh:path ab:domain ; sh:minCount 1 ; sh:class skos:Concept ] .
+ab:RoadmapShape a sh:NodeShape ;
+  sh:targetClass ab:Roadmap ;
+  sh:property [ sh:path ab:hasMilestone ; sh:minCount 4 ; sh:class ab:Milestone ] .
+ab:MilestoneShape a sh:NodeShape ;
+  sh:targetClass ab:Milestone ;
+  sh:property [ sh:path ab:targetYear ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:gYear ] ;
+  sh:property [ sh:path ab:objective ; sh:minCount 1 ; sh:datatype xsd:string ] .

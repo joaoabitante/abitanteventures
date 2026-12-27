@@ -1,0 +1,31 @@
+# João Carlos Bueno Abitante
+
+> Contador, analista financeiro na Urban e fundador do Autista Empreende. Desenvolve ferramentas fiscais e produtos com inteligência artificial.
+
+## Fontes do portfólio
+
+- [João Abitante | Contador, AI Builder e Autista Empreende](https://joao.abitante.net/)
+- [Projetos de João Abitante | Tecnologia, tributos e inclusão](https://joao.abitante.net/sites.html)
+- [João Abitante e Autista Empreende | Logotipos e cores](https://joao.abitante.net/marca.html)
+- [Dados estruturados do portfólio | João Abitante](https://joao.abitante.net/ontologia.html)
+- [Dados estruturados](https://joao.abitante.net/knowledge.jsonld)
+
+## Projetos disponíveis
+
+- [Contbit](https://contbit.tax/): Ferramentas para escritórios contábeis simularem os efeitos da reforma tributária e apresentarem cenários aos clientes.
+- [A Hora da Elisão Fiscal](https://elisaofiscal.tax/): Simulador para comparar regimes tributários no Brasil sem informar nome, CPF ou e-mail.
+- [Índigo Nexus](https://indigo.nexus/): Emulador de código aberto para explorar a história dos videogames, do Atari ao Dreamcast.
+- [Autista Empreende](https://autistaempreende.com.br/): Iniciativa que reúne ferramentas e conteúdo sobre trabalho, autonomia e empreendedorismo para pessoas autistas.
+- [Matriz de Risco PLD/FT](https://kyc.contbit.tax/): Avaliação de risco para conhecer o cliente (KYC) e orientar a diligência na prevenção à lavagem de dinheiro e ao financiamento do terrorismo.
+- [NeuroCompliance NR-1](https://nr1.abitante.net/): Questionários sobre riscos psicossociais e inclusão de profissionais neurodivergentes no trabalho.
+- [Simulador MEI](https://mei.contbit.tax/): Simulador financeiro do Autista Empreende para estimar o custo do DAS e acompanhar o limite de faturamento do MEI.
+- [Verificador cClassTrib](https://verificar.contbit.tax/): Verifica no XML de notas fiscais se o código de classificação tributária do IBS e da CBS é compatível com o CST.
+- [Parcelamento Federal](https://parcelamento.contbit.tax/): Simulador de parcelamento de débitos federais, com opções para MEI, Simples Nacional e dívida ativa.
+- [Mundo da Elisão Fiscal](https://mundo.elisaofiscal.net/): Mapa interativo para explorar a tributação em diferentes países e comparar cenários internacionais.
+- [Prêmio Cripto](https://premio.elisaofiscal.net/): Painel para comparar cotações de criptoativos entre corretoras e acompanhar diferenças de preço.
+- [Abitante de Pallet](https://pallet.abitante.net/): Meu diário de Pokémon TCG, com memórias de torneios, partidas e encontros com a comunidade.
+- [Copa 2026](https://copa.abitante.net/): Simulador para montar as chaves da Copa de 2026 e comparar palpites com os resultados dos jogos.
+
+## Em planejamento
+
+Indigo Games e AI Strategic Planner são propostas em validação. As metas de 2027 a 2030 não representam resultados alcançados.

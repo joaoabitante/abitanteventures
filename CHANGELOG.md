@@ -4,6 +4,12 @@ Todas as mudanças relevantes deste projeto são registradas aqui.
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 Histórico anterior a este arquivo: ver commits do repositório e o README.
 
+## [8] — 2026-12-27
+
+- Publica o portfólio João Abitante | Autista Empreende com 15 projetos, kit de marca, documentação semântica e sitemap de quatro páginas.
+- Mantém a verificação do Google e links antigos de indicação pelo WhatsApp. A página inicial passa a usar os contatos da versão 8.
+- Serve a pasta public com CSP e verificação SHA-384 dos scripts e estilos.
+
 ## [Não publicado]
 
 - Separa indicação, contratação e contato por WhatsApp.
