@@ -232,7 +232,7 @@
       "@id": "https://joao.abitante.net/knowledge.jsonld#interesse-futebol",
       "@type": "skos:Concept",
       "skos:prefLabel": {
-        "@value": "Futebol — Santos e Pelé",
+        "@value": "Futebol — Santos, Pelé e Neymar",
         "@language": "pt-BR"
       },
       "skos:inScheme": {
