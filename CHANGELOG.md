@@ -4,6 +4,10 @@ Todas as mudanças relevantes deste projeto são registradas aqui.
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 Histórico anterior a este arquivo: ver commits do repositório e o README.
 
+## [8.1] — 2026-12-27
+
+- Adiciona 15 ilustrações originais ao portfólio e ao diretório, com tamanhos responsivos, texto alternativo, dados estruturados e sitemap de imagens.
+
 ## [8.0.1] — 2026-12-27
 
 - Inclui o Santos de Neymar entre os interesses pessoais em Meu Universo.
