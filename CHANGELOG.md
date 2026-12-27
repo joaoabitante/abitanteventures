@@ -4,6 +4,10 @@ Todas as mudanças relevantes deste projeto são registradas aqui.
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 Histórico anterior a este arquivo: ver commits do repositório e o README.
 
+## [8.0.1] — 2026-12-27
+
+- Inclui o Santos de Neymar entre os interesses pessoais em Meu Universo.
+
 ## [8] — 2026-12-27
 
 - Publica o portfólio João Abitante | Autista Empreende com 15 projetos, kit de marca, documentação semântica e sitemap de quatro páginas.
