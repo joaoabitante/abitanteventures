@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 · Plano em Foco
+
+- Atualiza nome e símbolo no portfólio e no catálogo. Mantém o endereço e a âncora anterior.
+
 ## 2026-12-29 · Planejamento Estratégico por Autista Empreende
 
 - Apresenta a triagem tributária com Fator R no portfólio e no diretório.

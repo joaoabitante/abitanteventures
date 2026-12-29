@@ -1005,8 +1005,8 @@
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-ai-strategic-planner",
       "@type": "WebApplication",
-      "name": "Planejamento Estratégico por Autista Empreende",
-      "description": "Faça uma triagem tributária com o método de A Hora da Elisão Fiscal ou revise o orçamento e a preparação para compra ou venda de uma empresa. Receba um PDF gratuito de duas páginas e peça uma proposta a João.",
+      "name": "Plano em Foco por Autista Empreende",
+      "description": "Planejamento estratégico para revisar impostos, organizar o caixa ou negociar uma empresa. Escolha um tema e gere seu diagnóstico gratuito em duas páginas.",
       "creator": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#joao"
       },
@@ -1019,7 +1019,7 @@
       "prov:wasDerivedFrom": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "image": "https://joao.abitante.net/icones/ai-strategic-planner.png",
+      "image": "https://joao.abitante.net/icones/plano-em-foco.svg",
       "url": "https://planner.abitante.net/"
     },
     {
