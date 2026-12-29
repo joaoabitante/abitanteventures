@@ -4,6 +4,10 @@
 
 - Apresenta a triagem tributária com Fator R no portfólio e no diretório.
 
+## 2026-12-29 · Documentação interna
+
+- O `AGENTS.md` orienta a distinguir resultados verificados, hipóteses e pendências nas respostas ao usuário.
+
 ## 2026-12-29 · Strateg Planner por Autista Empreende
 
 - Atualiza a consulta gratuita, o diretório e o catálogo. Preserva os links existentes.
