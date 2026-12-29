@@ -1005,8 +1005,8 @@
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-ai-strategic-planner",
       "@type": "WebApplication",
-      "name": "AI Strategic Planner",
-      "description": "Compare o orçamento com os gastos do mês e confira divergências entre notas fiscais, tributos e lançamentos contábeis. A demonstração da Alpha 8 usa dados fictícios.",
+      "name": "Strateg Planner por Autista Empreende",
+      "description": "Descreva sua empresa ou selecione um documento. Gere no navegador um relatório gratuito de duas páginas sobre planejamento financeiro, compra e venda de empresas ou tributos. Depois, converse com João sobre a consultoria.",
       "creator": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#joao"
       },
