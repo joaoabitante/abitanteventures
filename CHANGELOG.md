@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 · Identidade visual
+
+- Atualiza o favicon e os ícones de atalho para facilitar a identificação em abas e favoritos.
+
 ## 2026-12-29 · Compartilhamento
 
 - Atualiza a prévia das quatro páginas públicas com a ilustração do escritório e inclui descrição para Open Graph e X. Preserva o endereço anterior da imagem.
