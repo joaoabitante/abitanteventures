@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 · Strateg Planner por Autista Empreende
+
+- Atualiza a consulta gratuita, o diretório e o catálogo. Preserva os links existentes.
+
 ## 2026-12-29 · Identidade visual
 
 - Atualiza o favicon e os ícones de atalho para facilitar a identificação em abas e favoritos.
