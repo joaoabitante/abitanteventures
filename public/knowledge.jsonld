@@ -1004,25 +1004,23 @@
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-ai-strategic-planner",
-      "@type": "ab:Initiative",
+      "@type": "WebApplication",
       "name": "AI Strategic Planner",
-      "description": "Ideia de ferramenta para comparar cenários e organizar decisões de planejamento estratégico. Ainda em validação.",
+      "description": "Compare o orçamento com os gastos do mês e confira divergências entre notas fiscais, tributos e lançamentos contábeis. A demonstração da Alpha 8 usa dados fictícios.",
       "creator": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#joao"
       },
       "ab:domain": {
-        "@id": "https://joao.abitante.net/knowledge.jsonld#tema-futuro"
+        "@id": "https://joao.abitante.net/knowledge.jsonld#tema-taxtech"
       },
       "ab:lifecycleStatus": {
-        "@id": "https://joao.abitante.net/knowledge.jsonld#status-planejado"
+        "@id": "https://joao.abitante.net/knowledge.jsonld#status-existente"
       },
       "prov:wasDerivedFrom": {
-        "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-declaracao"
+        "@id": "https://joao.abitante.net/knowledge.jsonld#fonte-portfolio"
       },
-      "ab:plannedIn": {
-        "@id": "https://joao.abitante.net/knowledge.jsonld#milestone-2027"
-      },
-      "image": "https://joao.abitante.net/icones/ai-strategic-planner.png"
+      "image": "https://joao.abitante.net/icones/ai-strategic-planner.png",
+      "url": "https://planner.abitante.net/"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#roadmap",
