@@ -26,7 +26,7 @@
 - [Abitante de Pallet](https://pallet.abitante.net/): Meu diário de Pokémon TCG, com memórias de torneios, partidas e encontros com a comunidade.
 - [Copa 2026](https://copa.abitante.net/): Simulador para montar as chaves da Copa de 2026 e comparar palpites com os resultados dos jogos.
 
-- [Strateg Planner por Autista Empreende](https://planner.abitante.net/): Descreva sua empresa ou selecione um documento. Gere no navegador um relatório gratuito de duas páginas sobre planejamento financeiro, compra e venda de empresas ou tributos. Depois, converse com João sobre a consultoria.
+- [Planejamento Estratégico por Autista Empreende](https://planner.abitante.net/): Faça uma triagem tributária com o método de A Hora da Elisão Fiscal ou revise o orçamento e a preparação para compra ou venda de uma empresa. Receba um PDF gratuito de duas páginas e peça uma proposta a João.
 
 ## Em planejamento
 

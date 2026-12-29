@@ -1005,8 +1005,8 @@
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-ai-strategic-planner",
       "@type": "WebApplication",
-      "name": "Strateg Planner por Autista Empreende",
-      "description": "Descreva sua empresa ou selecione um documento. Gere no navegador um relatório gratuito de duas páginas sobre planejamento financeiro, compra e venda de empresas ou tributos. Depois, converse com João sobre a consultoria.",
+      "name": "Planejamento Estratégico por Autista Empreende",
+      "description": "Faça uma triagem tributária com o método de A Hora da Elisão Fiscal ou revise o orçamento e a preparação para compra ou venda de uma empresa. Receba um PDF gratuito de duas páginas e peça uma proposta a João.",
       "creator": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#joao"
       },
