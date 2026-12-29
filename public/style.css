@@ -53,18 +53,18 @@ body{background:var(--bg);color:var(--ink)}
 .button{border-radius:9px;font-size:1rem}
 .hero-scene{border:0}
 .hero-scene:before,.racing-edge{display:none}
-.hero-scene .hero{position:static;display:block;padding-block:clamp(56px,5.5vw,98px);min-height:0}
-.hero-copy{position:relative;z-index:2;width:55%}
+.hero-scene .hero{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:0;width:min(100%,1680px);padding:0;min-height:0;align-items:stretch}
+.hero-copy{min-width:0;align-self:center;padding:clamp(32px,3.5vw,64px) clamp(24px,3vw,48px) clamp(32px,3.5vw,64px) max(36px,calc((min(100vw,1680px) - var(--max))/2))}
 .hero .hero-name{font-size:.875rem;letter-spacing:.1em;text-transform:uppercase;color:#e1dcff;margin:0 0 22px}
 .signal{width:20px;height:12px;background:var(--papaya);box-shadow:-8px 0 var(--lavender);margin-inline:9px}
 .hero h1{font-size:clamp(3rem,5.15vw,5.15rem);font-weight:780;letter-spacing:-.06em;line-height:1.02;color:#faf9ff;text-wrap:balance}
 .hero h1 span{font-size:.91em;color:var(--papaya)}
-.hero .hero-description{max-width:29em;width:83%;font-size:1.125rem;line-height:1.6;color:#dedff2;margin:24px 0 30px}
+.hero .hero-description{max-width:29em;width:100%;font-size:1.125rem;line-height:1.6;color:#dedff2;margin:24px 0 30px}
 .hero .hero-actions{gap:14px;margin:0}
 .hero .hero-actions .button{padding:14px 26px;min-height:52px}
-.hero-scene .hero-visual{position:absolute;inset:0 0 0 auto;width:60%;max-width:none;z-index:0;height:100%;margin:0}
-.hero-visual .portrait-container{margin:0;width:100%;height:100%;border:0;box-shadow:none;border-radius:0;mask-image:none}
-.hero-visual .portrait-container img{width:100%;height:100%;object-fit:cover;object-position:62% 10%;max-height:none}
+.hero-scene .hero-visual{position:relative;align-self:stretch;width:100%;max-width:none;min-height:min(40.5vw,680.4px);min-width:0;margin:0}
+.hero-visual .portrait-container{position:absolute;inset:0;margin:0;width:100%;height:100%;border:0;box-shadow:none;border-radius:0;mask-image:none}
+.hero-visual .portrait-container img{width:100%;height:100%;object-fit:cover;object-position:43% 50%;max-height:none}
 .trustbar{background:#1b1e40;border-block:1px solid #ffffff1f}
 .trust-inner strong{color:#c6baff}
 .section h2,.ventures-strip h2{letter-spacing:-.045em}
@@ -81,14 +81,14 @@ body{background:var(--bg);color:var(--ink)}
 @media(min-width:851px) and (max-width:1100px){.nav .brand{width:188px}.nav nav{gap:12px}.nav nav a{font-size:.875rem}.nav .nav-cta{display:none}.hero h1{font-size:5.4vw}}
 @media(max-width:850px){
 .nav .brand{width:min(236px,61vw)}.nav{height:72px;gap:6px}
-.hero-scene .hero{padding-block:38px 0}
-.hero-copy{width:100%}
+.hero-scene .hero{display:block;padding:0}
+.hero-copy{width:min(100% - 36px,650px);margin:auto;padding:36px 0 10px}
 .hero h1{font-size:clamp(2rem,9.7vw,4rem)}
 .hero h1 br:first-of-type{display:none}
 
 .hero .hero-description{font-size:1.0625rem;width:100%;margin:18px 0 22px}
 .hero .hero-name{font-size:.8125rem;letter-spacing:.055em;margin-bottom:16px}
-.hero-scene .hero-visual{position:relative;width:100vw;left:50%;transform:translateX(-50%);height:auto;aspect-ratio:1.38;margin-top:16px}
+.hero-scene .hero-visual{min-height:0;aspect-ratio:4/3;margin-top:16px}
 .hero-visual .portrait-container{mask-image:none}
 .hero .hero-actions .button{flex:0 1 auto;width:auto;padding:12px 16px;font-size:.9375rem}
 .hero .hero-actions{display:flex;gap:10px;flex-direction:row;flex-wrap:wrap}
@@ -151,7 +151,6 @@ footer a:focus-visible{outline-color:var(--accent)}
  html{scroll-padding-top:60px}
 }
 @media(min-width:1600px){
- .hero-scene .hero-visual{width:calc(50% + 180px)}
  .hero-visual .portrait-container{mask-image:none}
 }
 
@@ -214,5 +213,12 @@ main[tabindex="-1"]:focus{outline:none}
 .catalog article h3{margin-bottom:6px}
 @media(max-width:670px){.catalog article{gap:14px}}
 
-.hero h1,.section h2{font-family:"Trebuchet MS",Arial,sans-serif;font-weight:700}.hero h1{font-size:clamp(2.15rem,4.65vw,4.5rem);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+.hero h1,.section h2{font-family:"Trebuchet MS",Arial,sans-serif;font-weight:700}.hero h1{font-size:clamp(2.15rem,4.05vw,3.92rem);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+@media(min-width:851px) and (max-width:1100px){
+  .hero .hero-actions .button{padding:12px 15px;font-size:.94rem}
+  .hero .hero-description{font-size:1rem;margin:18px 0 22px}
+}
+@media(max-width:850px){
+  .hero h1{font-size:clamp(1.85rem,8.65vw,3.2rem)}
+}
 .hero-description{max-width:54ch}
