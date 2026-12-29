@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 · Compartilhamento
+
+- Atualiza a prévia das quatro páginas públicas com a ilustração do escritório e inclui descrição para Open Graph e X. Preserva o endereço anterior da imagem.
+
 ## 2026-12-29 · Ilustração do portal
 
 - Diferencia a Ferrari F40 e a McLaren P1 e identifica as cartas de Pikachu e Charizard. Separa a ilustração do texto para evitar sobreposição e cortes nas telas menores.
