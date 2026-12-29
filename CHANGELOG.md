@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 · AI Strategic Planner
+
+- Publica a demonstração Alpha 8 em TaxTech e no diretório de contabilidade e tributos. Atualiza os dados estruturados e a lista de projetos.
+
 ## 2026-12-29 · Compartilhamento
 
 - Atualiza a prévia das quatro páginas públicas com a ilustração do escritório e inclui descrição para Open Graph e X. Preserva o endereço anterior da imagem.
