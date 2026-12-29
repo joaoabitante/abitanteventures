@@ -24,7 +24,7 @@
 .ref-widget[data-theme="contbit"] {
   --ref-accent: #e6bc55;
   --ref-accent2: #f4d27a;
-  background: linear-gradient(160deg, rgba(230, 188, 85, 0.08), rgba(255, 255, 255, 0.02));
+  background:rgba(230, 188, 85, 0.08);
   border-color: rgba(230, 188, 85, 0.22);
 }
 .ref-widget[data-theme="abitante"] {
@@ -33,7 +33,7 @@
   --ref-bg: rgba(18, 24, 46, 0.55);
   --ref-bd: rgba(120, 160, 255, 0.18);
   --ref-muted: #9aa7c7;
-  background: linear-gradient(160deg, rgba(56, 189, 248, 0.1), rgba(18, 24, 46, 0.4));
+  background:rgba(56, 189, 248, 0.1);
 }
 .ref-widget[data-theme="elisao"] {
   --ref-accent: #149063;
