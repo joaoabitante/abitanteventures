@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 · Identidade visual
+
+- Atualiza o favicon e os ícones de atalho para facilitar a identificação em abas e favoritos.
+
 ## 2026-12-29 · AI Strategic Planner
 
 - Publica a demonstração Alpha 8 em TaxTech e no diretório de contabilidade e tributos. Atualiza os dados estruturados e a lista de projetos.
