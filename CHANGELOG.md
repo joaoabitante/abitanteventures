@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 · Ilustração do portal
+
+- Diferencia a Ferrari F40 e a McLaren P1 e identifica as cartas de Pikachu e Charizard. Separa a ilustração do texto para evitar sobreposição e cortes nas telas menores.
+
 ## 2026-12-29 · Interface
 
 - Cores sólidas, revisão de legibilidade e orientação inicial para a tarefa principal.
