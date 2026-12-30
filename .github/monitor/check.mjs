@@ -32,17 +32,14 @@ async function test(target) {
       if(req.method()!=='GET' || url.origin!==origin ||
          !(asset || (req.resourceType()==='document' && url.pathname==='/')))
         return route.abort();
-      try {
-        const res=await route.fetch({maxRedirects:0,timeout:15000});
-        if(res.status()>=300 && res.status()<400)
-          return route.fulfill({status:res.status(),body:''});
-        await route.fulfill({response:res});
-      } catch { await route.abort().catch(()=>{}); }
+      // Leituras feitas pelo navegador.
+      return route.continue();
     });
     const page=await ctx.newPage();
     page.setDefaultTimeout(5000);
     const res=await page.goto(origin+'/',{waitUntil:'domcontentloaded',timeout:30000});
     if(!res) return 'Sem resposta';
+    if(new URL(page.url()).origin !== origin) return 'Redirecionamento externo';
     if(res.status()!==200) return 'HTTP '+res.status();
     await page.waitForFunction(()=>document.body?.innerText.trim().length>=50,null,{timeout:7000}).catch(()=>{});
     const title=(await page.title()).trim().toLowerCase();
