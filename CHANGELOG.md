@@ -2,7 +2,7 @@
 
 ## 2026-12-30 · Monitoramento
 
-- Verifica a disponibilidade a cada hora pelo GitHub Actions. O resumo identifica os projetos por número e omite os endereços.
+- Verifica a disponibilidade a cada hora pelo GitHub Actions. O resumo identifica os projetos por número e omite os endereços. O navegador do executor verifica a origem da página final.
 
 ## 2026-12-29 · Plano em Foco
 
