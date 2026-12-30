@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30 · Monitoramento
+
+- Verifica a disponibilidade a cada hora pelo GitHub Actions. O resumo identifica os projetos por número e omite os endereços.
+
 ## 2026-12-29 · Plano em Foco
 
 - Atualiza nome e símbolo no portfólio e no catálogo. Mantém o endereço e a âncora anterior.
