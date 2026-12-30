@@ -1,0 +1,86 @@
+import { createHash } from 'node:crypto';
+import { appendFileSync } from 'node:fs';
+import { setTimeout as delay } from 'node:timers/promises';
+import { chromium } from 'playwright-core';
+
+const config = JSON.parse(process.env.PUBLIC_SITE_CHECKS_V1 || '[]');
+delete process.env.PUBLIC_SITE_CHECKS_V1;
+if (config.length !== 20 || new Set(config.map(t=>t.host)).size !== 20 ||
+    config.some(t => !/^[a-z0-9.-]+$/.test(t.host)) ||
+    config.filter(t=>t.notice).length !== 1) throw Error('Configuração inválida');
+
+const browser = await chromium.launch({channel:'chrome', env: {
+  HOME:process.env.HOME, PATH:process.env.PATH, TEMP:process.env.TEMP,
+  SystemRoot:process.env.SystemRoot, TMPDIR:process.env.TMPDIR
+}});
+async function test(target) {
+  const origin = 'https://' + target.host;
+  const ctx = await browser.newContext({serviceWorkers:'block',acceptDownloads:false,
+      viewport:{width:target.menu?390:1366,height:844}});
+  try {
+    if (target.notice) {
+      const res = await ctx.request.get(origin+'/',{maxRedirects:0,timeout:15000});
+      if(res.status()!==200) return 'HTTP '+res.status();
+      const digest = createHash('sha256').update(await res.body()).digest('hex');
+      return digest===target.notice ? 'OK' : 'Conteúdo alterado';
+    }
+    await ctx.routeWebSocket('**/*',ws=>ws.close());
+    await ctx.route('**/*',async route=>{
+      const req=route.request(), url=new URL(req.url());
+      const asset=['script','stylesheet','font'].includes(req.resourceType()) ||
+          /\.(wasm|data)$/.test(url.pathname);
+      if(req.method()!=='GET' || url.origin!==origin ||
+         !(asset || (req.resourceType()==='document' && url.pathname==='/')))
+        return route.abort();
+      try {
+        const res=await route.fetch({maxRedirects:0,timeout:15000});
+        if(res.status()>=300 && res.status()<400)
+          return route.fulfill({status:res.status(),body:''});
+        await route.fulfill({response:res});
+      } catch { await route.abort().catch(()=>{}); }
+    });
+    const page=await ctx.newPage();
+    page.setDefaultTimeout(5000);
+    const res=await page.goto(origin+'/',{waitUntil:'domcontentloaded',timeout:30000});
+    if(!res) return 'Sem resposta';
+    if(res.status()!==200) return 'HTTP '+res.status();
+    await page.waitForFunction(()=>document.body?.innerText.trim().length>=50,null,{timeout:7000}).catch(()=>{});
+    const title=(await page.title()).trim().toLowerCase();
+    const body=page.locator('body');
+    const content=(await body.innerText()).trim().toLowerCase();
+    if(!title || /fora do ar|indisponível|manutenção|just a moment|access denied/.test(title))
+      return 'Título inesperado';
+    if(content.length<50 || !await body.isVisible()) return 'Conteúdo insuficiente';
+    if(target.title && !(title===target.title || title.startsWith(target.title+' '))) return 'Título inesperado';
+    if(target.words && !target.words.some(word=>content.includes(word))) return 'Conteúdo inesperado';
+    if(target.menu){
+      const button=page.locator('#menu-toggle');
+      await button.click();
+      if(!await page.locator('#navlinks').isVisible()) return 'Menu indisponível';
+      await page.keyboard.press('Escape');
+      if(await button.getAttribute('aria-expanded')!=='false') return 'Menu não fechou';
+    }
+    return 'OK';
+  } finally { await ctx.close(); }
+}
+const results=[];
+let cursor=0;
+async function worker(){
+  while(cursor<config.length){
+    const index=cursor++, target=config[index];
+    let state='Inconclusivo';
+    for(let attempt=0;attempt<2;attempt++){
+      try { state=await test(target); } catch { state='Leitura inconclusiva'; }
+      if(state==='OK'||target.notice||state==='HTTP 403') break;
+      if(!attempt) await delay(3000);
+    }
+    results[index]=state;
+  }
+}
+try { await Promise.all(Array.from({length:4},worker)); }
+finally { await browser.close(); }
+const lines=results.map((state,i)=>'P'+String(i+1).padStart(2,'0')+' | '+state);
+const summary=['Projeto | Verificação','--- | ---',...lines].join('\n')+'\n';
+console.log(summary);
+if(process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
+if(results.length!==config.length || results.some(s=>s!=='OK')) process.exitCode=1;
