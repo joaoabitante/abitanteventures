@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31 · ContBit e trabalho global
+
+Painel com acesso ao filme e ao demonstrativo, catálogo e dados estruturados atualizados para brasileiros que recebem em cripto e querem escolher onde morar.
+
 ## 2026-12-31 · Demonstrativo ContBit
 
 O painel do portfólio destaca apenas LLC americana e leva ao demonstrativo de vida. Catálogo e dados estruturados alinhados.
