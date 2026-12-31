@@ -2,7 +2,7 @@
 
 ## 2026-12-31 · Demonstrativo ContBit
 
-O painel do portfólio leva à comparação de orçamentos familiares.
+O painel do portfólio destaca apenas LLC americana e leva ao demonstrativo de vida. Catálogo e dados estruturados alinhados.
 
 
 ## 2026-12-31 · ContBit
