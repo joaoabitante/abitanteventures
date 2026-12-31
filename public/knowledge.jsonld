@@ -708,7 +708,7 @@
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-contbit",
       "@type": "WebSite",
       "name": "ContBit Tax",
-      "description": "Contabilidade para sua empresa global. Veja quando uma LLC americana vale a pena para quem trabalha com clientes no exterior.",
+      "description": "Contabilidade para brasileiros que trabalham para clientes do mundo todo, recebem em cripto e querem escolher onde morar. Veja quando vale a pena abrir uma LLC americana.",
       "creator": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#joao"
       },
