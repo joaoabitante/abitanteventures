@@ -39,6 +39,16 @@ async function test(target) {
     page.setDefaultTimeout(5000);
     const res=await page.goto(origin+'/',{waitUntil:'domcontentloaded',timeout:30000});
     if(!res) return 'Sem resposta';
+    if(res.status()===403 && target.warnOnDenied) {
+      // Apenas categorias fixas. Não publicar cabeçalhos, identificadores ou HTML.
+      const h=res.headers();
+      const category=h['cf-mitigated']==='challenge' ? 'desafio Cloudflare'
+        : h['x-vercel-mitigated']==='challenge' ? 'desafio Vercel'
+        : h['x-vercel-id'] ? 'resposta com identificador Vercel'
+        : h['cf-ray'] ? 'via Cloudflare, origem da recusa indeterminada'
+        : 'origem da recusa indeterminada';
+      console.log('Diagnóstico P'+String(config.indexOf(target)+1).padStart(2,'0')+' - '+category);
+    }
     if(new URL(page.url()).origin !== origin) return 'Redirecionamento externo';
     if(res.status()!==200) return 'HTTP '+res.status();
     await page.waitForFunction(()=>document.body?.innerText.trim().length>=50,null,{timeout:7000}).catch(()=>{});

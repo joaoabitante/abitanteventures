@@ -2,6 +2,8 @@
 
 ## 2026-12-31 · Monitoramento
 
+- Identifica desafios de acesso pelo cabeçalho da resposta, sem registrar dados da requisição ou alterar o teste.
+
 - Amplia a cobertura para 21 projetos e agenda duas verificações por hora. A recusa de acesso prevista gera aviso de resultado inconclusivo e mantém o código HTTP no resumo.
 
 ## 2026-12-30 · Monitoramento
