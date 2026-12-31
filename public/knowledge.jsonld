@@ -725,7 +725,7 @@
       "brand": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#contbit-marca"
       },
-      "image": "https://joao.abitante.net/icones/contbit-tax.svg"
+      "image": "https://joao.abitante.net/icones/contbit-moeda.png"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-a-hora-da-elisao-fiscal",
