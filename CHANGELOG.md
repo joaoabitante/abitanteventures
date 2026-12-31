@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-31 · ContBit
+
+Ícone em pixel art nas listas de projetos. O painel em destaque usa a moeda detalhada.
+
+
 ## 2026-12-31 · Trabalhador global
 
 Painel da ContBit com moeda, globo azul e dourado e link para a tabela dos quatro cenários.
