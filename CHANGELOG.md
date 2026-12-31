@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-31 · Trabalhador global
+
+Painel da ContBit com moeda, globo azul e dourado e link para a tabela dos quatro cenários.
+
+
 ## 2026-12-31 · ContBit Tax
 
 - Painel de destaque com globo, link para o simulador e atualização do catálogo, ícone e dados estruturados.

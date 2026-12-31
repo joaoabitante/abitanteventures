@@ -708,7 +708,7 @@
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-contbit",
       "@type": "WebSite",
       "name": "ContBit Tax",
-      "description": "Planejamento tributário para brasileiros que trabalham pelo mundo, com comparação entre pessoa física, LLC e DAO LLC e emissão de invoices em cripto.",
+      "description": "Planejamento empresarial e familiar para o trabalhador global. Compare Simples Nacional, Lucro Presumido, Lucro Real e LLC de Wyoming para residentes fiscais no Brasil.",
       "creator": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#joao"
       },
