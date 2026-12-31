@@ -3,9 +3,9 @@ import { appendFileSync } from 'node:fs';
 import { setTimeout as delay } from 'node:timers/promises';
 import { chromium } from 'playwright-core';
 
-const config = JSON.parse(process.env.PUBLIC_SITE_CHECKS_V1 || '[]');
-delete process.env.PUBLIC_SITE_CHECKS_V1;
-if (config.length !== 20 || new Set(config.map(t=>t.host)).size !== 20 ||
+const config = JSON.parse(process.env.PUBLIC_SITE_CHECKS_V2 || '[]');
+delete process.env.PUBLIC_SITE_CHECKS_V2;
+if (config.length !== 21 || new Set(config.map(t=>t.host)).size !== 21 ||
     config.some(t => !/^[a-z0-9.-]+$/.test(t.host)) ||
     config.filter(t=>t.notice).length !== 1) throw Error('Configuração inválida');
 
@@ -80,4 +80,13 @@ const lines=results.map((state,i)=>'P'+String(i+1).padStart(2,'0')+' | '+state);
 const summary=['Projeto | Verificação','--- | ---',...lines].join('\n')+'\n';
 console.log(summary);
 if(process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
-if(results.length!==config.length || results.some(s=>s!=='OK')) process.exitCode=1;
+let failed = results.length !== config.length;
+for (const [i,state] of results.entries()) {
+  if (state === 'OK') continue;
+  if (state === 'HTTP 403' && config[i].warnOnDenied === true && !config[i].notice) {
+    console.log('::warning::P'+String(i+1).padStart(2,'0')+' acesso recusado (HTTP 403). Disponibilidade inconclusiva.');
+  } else {
+    failed = true;
+  }
+}
+if (failed) process.exitCode=1;
