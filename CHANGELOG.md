@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31 · Monitoramento
+
+- Amplia a cobertura para 21 projetos e agenda duas verificações por hora. A recusa de acesso prevista gera aviso de resultado inconclusivo e mantém o código HTTP no resumo.
+
 ## 2026-12-30 · Monitoramento
 
 - Verifica a disponibilidade a cada hora pelo GitHub Actions. O resumo identifica os projetos por número e omite os endereços. O navegador do executor verifica a origem da página final.
