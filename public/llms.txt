@@ -12,7 +12,7 @@
 
 ## Projetos disponíveis
 
-- [ContBit Tax](https://contbit.tax/): Planejamento tributário para brasileiros que trabalham pelo mundo, com comparação entre pessoa física, LLC e DAO LLC e emissão de invoices em cripto.
+- [ContBit Tax](https://contbit.tax/): Planejamento empresarial e familiar para o trabalhador global. Compare Simples Nacional, Lucro Presumido, Lucro Real e LLC de Wyoming para residentes fiscais no Brasil.
 - [A Hora da Elisão Fiscal](https://elisaofiscal.tax/): Simulador para comparar regimes tributários no Brasil sem informar nome, CPF ou e-mail.
 - [Índigo Nexus](https://indigo.nexus/): Emulador de código aberto para explorar a história dos videogames, do Atari ao Dreamcast.
 - [Autista Empreende](https://autistaempreende.com.br/): Iniciativa que reúne ferramentas e conteúdo sobre trabalho, autonomia e empreendedorismo para pessoas autistas.
