@@ -303,7 +303,7 @@
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#contbit-marca",
       "@type": "Brand",
-      "name": "Contbit",
+      "name": "ContBit Tax",
       "url": "https://contbit.tax/"
     },
     {
@@ -707,8 +707,8 @@
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-contbit",
       "@type": "WebSite",
-      "name": "Contbit",
-      "description": "Ferramentas para escritórios contábeis simularem os efeitos da reforma tributária e apresentarem cenários aos clientes.",
+      "name": "ContBit Tax",
+      "description": "Planejamento tributário para brasileiros que trabalham pelo mundo, com comparação entre pessoa física, LLC e DAO LLC e emissão de invoices em cripto.",
       "creator": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#joao"
       },
@@ -725,7 +725,7 @@
       "brand": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#contbit-marca"
       },
-      "image": "https://joao.abitante.net/icones/contbit.png"
+      "image": "https://joao.abitante.net/icones/contbit-tax.svg"
     },
     {
       "@id": "https://joao.abitante.net/knowledge.jsonld#projeto-a-hora-da-elisao-fiscal",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31 · ContBit Tax
+
+- Painel de destaque com globo, link para o simulador e atualização do catálogo, ícone e dados estruturados.
+
 ## 2026-12-31 · Monitoramento
 
 - Identifica desafios de acesso pelo cabeçalho da resposta, sem registrar dados da requisição ou alterar o teste.

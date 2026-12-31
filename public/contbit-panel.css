@@ -1,0 +1,15 @@
+.indigo-feature.contbit-panel{background:#081a19;border-color:#244e45;color:#f7fbf8}
+.contbit-panel .indigo-copy .eyebrow,.contbit-panel .indigo-copy h3 span,.contbit-panel .cb-sim{color:#73f1cf}
+.contbit-panel .indigo-copy .line{background:#73f1cf}
+.contbit-panel .indigo-copy p{color:#d7e5e1}
+.contbit-panel .indigo-copy .indigo-note{color:#b8d6cf}
+.contbit-panel .platform-tags span{color:#e5f9f4;border-color:#437268;border-radius:20px}
+.contbit-panel .indigo-art{background:#081a19;padding:4px}
+.contbit-panel .indigo-art img{width:100%;height:auto;max-height:435px}
+.contbit-panel .indigo-copy .button{background:#73f1cf;border-color:#73f1cf;color:#081a19}
+.contbit-panel .indigo-copy .button:hover{background:#abffe8}
+.contbit-panel .cb-actions{display:flex;align-items:center;gap:14px 20px;flex-wrap:wrap}
+.contbit-panel .cb-sim{font-weight:700;text-underline-offset:5px;padding:10px 0}
+.contbit-panel .cb-sim:hover{color:white}
+.contbit-panel a:focus-visible{outline:3px solid white;outline-offset:3px}
+@media(max-width:600px){.contbit-panel .indigo-art img{max-height:265px}.contbit-panel .indigo-copy{padding-bottom:8px}}

@@ -12,7 +12,7 @@
 
 ## Projetos disponíveis
 
-- [Contbit](https://contbit.tax/): Ferramentas para escritórios contábeis simularem os efeitos da reforma tributária e apresentarem cenários aos clientes.
+- [ContBit Tax](https://contbit.tax/): Planejamento tributário para brasileiros que trabalham pelo mundo, com comparação entre pessoa física, LLC e DAO LLC e emissão de invoices em cripto.
 - [A Hora da Elisão Fiscal](https://elisaofiscal.tax/): Simulador para comparar regimes tributários no Brasil sem informar nome, CPF ou e-mail.
 - [Índigo Nexus](https://indigo.nexus/): Emulador de código aberto para explorar a história dos videogames, do Atari ao Dreamcast.
 - [Autista Empreende](https://autistaempreende.com.br/): Iniciativa que reúne ferramentas e conteúdo sobre trabalho, autonomia e empreendedorismo para pessoas autistas.
