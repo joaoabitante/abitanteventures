@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01 · Página inicial e catálogo
+
+Atalhos para os simuladores e a matriz de risco, busca local por assunto, filtros combináveis e acesso direto aos projetos. A apresentação pessoal, os serviços e os canais mantêm os links originais.
+
 ## 2027-01-01 · Acervo do Autista Empreende TV
 
 O botão Explorar vídeos abre a busca e os filtros em autistaempreende.com.br/videos/.
