@@ -736,6 +736,7 @@
         "@id": "https://joao.abitante.net/knowledge.jsonld#joao"
       },
       "url": "https://elisaofiscal.tax/",
+      "subjectOf": {"@type": "CollectionPage", "url": "https://elisaofiscal.tax/videos", "name": "A Hora da Elisão Fiscal · Acervo de vídeos"},
       "ab:domain": {
         "@id": "https://joao.abitante.net/knowledge.jsonld#tema-taxtech"
       },
