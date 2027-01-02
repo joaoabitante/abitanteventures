@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01 · Acervo do Autista Empreende TV
+
+O botão Explorar vídeos abre a busca e os filtros em autistaempreende.com.br/videos/.
+
 ## 2027-01-01 · Autista Empreende TV
 
 A seção Canais apresenta os dois canais com ilustrações locais, episódio em destaque e acesso aos respectivos vídeos.
