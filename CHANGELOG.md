@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01 · Autista Empreende TV
+
+A seção Canais apresenta os dois canais com ilustrações locais, episódio em destaque e acesso aos respectivos vídeos.
+
 ## 2027-01-01 · Canal A Hora da Elisão Fiscal
 
 Seção Canal com links para o acervo, o YouTube e a entrevista sobre Bitcoin no caixa da empresa. O simulador continua no catálogo de projetos.
