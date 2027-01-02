@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01 · Canal A Hora da Elisão Fiscal
+
+Seção Canal com links para o acervo, o YouTube e a entrevista sobre Bitcoin no caixa da empresa. O simulador continua no catálogo de projetos.
+
 ## 2026-12-31 · ContBit e trabalho global
 
 Painel com acesso ao filme e ao demonstrativo, catálogo e dados estruturados atualizados para brasileiros que recebem em cripto e querem escolher onde morar.

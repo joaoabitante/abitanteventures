@@ -13,6 +13,7 @@
 ## Projetos disponíveis
 
 - [ContBit Tax](https://contbit.tax/): Contabilidade para brasileiros que trabalham para clientes do mundo todo, recebem em cripto e querem escolher onde morar. Veja quando vale a pena abrir uma LLC americana.
+- [A Hora da Elisão Fiscal · vídeos](https://elisaofiscal.tax/videos): Acervo de entrevistas e palestras do [canal no YouTube](https://www.youtube.com/@ahoradaelisao).
 - [A Hora da Elisão Fiscal](https://elisaofiscal.tax/): Simulador para comparar regimes tributários no Brasil sem informar nome, CPF ou e-mail.
 - [Índigo Nexus](https://indigo.nexus/): Emulador de código aberto para explorar a história dos videogames, do Atari ao Dreamcast.
 - [Autista Empreende](https://autistaempreende.com.br/): Iniciativa que reúne ferramentas e conteúdo sobre trabalho, autonomia e empreendedorismo para pessoas autistas.
