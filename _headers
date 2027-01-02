@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; script-src 'sha384-HY2IwaVVNxdRZ4AikKJzQ9u5F3EB6vLHVdW7bYyOaRlpbjxqYCEO0TO7zLiPjy6E' 'sha384-PBUeOvUKfCEpJESoeFXrJvb6h27CWFNw7PA8vr2xAAychmsQ6pQhNr+hUwIigJu9'; connect-src https://joao.abitante.net/robots.txt; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; worker-src 'none'; font-src 'none'; media-src 'none'; manifest-src 'none'
+  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; script-src 'sha384-ByZqY4QpuSYIBWAmPyGIw58H8MLRznqf+mUJGmapXAAI79KaDbtncJNk/zMZZlRE' 'sha384-PBUeOvUKfCEpJESoeFXrJvb6h27CWFNw7PA8vr2xAAychmsQ6pQhNr+hUwIigJu9'; connect-src https://joao.abitante.net/robots.txt; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; worker-src 'none'; font-src 'none'; media-src 'none'; manifest-src 'none'
   X-DNS-Prefetch-Control: off
   Referrer-Policy: no-referrer
   X-Content-Type-Options: nosniff
